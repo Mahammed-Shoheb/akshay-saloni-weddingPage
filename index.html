@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akshay & Saloni Wedding</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Global Styles */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Roboto", sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: #fff8f0;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Great Vibes", cursive;
+        color: #b85c38;
+        margin-bottom: 10px;
+      }
+      h2 {
+        font-size: 2rem;
+      }
+      h3 {
+        font-size: 1.5rem;
+      }
+      p {
+        margin-bottom: 15px;
+      }
+      a {
+        color: #b85c38;
+        text-decoration: none;
+      }
+
+      /* Navigation */
+      nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: #fff5ee;
+        padding: 10px 0;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+      }
+      .nav-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 15px;
+      }
+      .nav-brand {
+        font-family: "Great Vibes", cursive;
+        font-size: 1.5rem;
+        color: #b85c38;
+      }
+      .menu-toggle {
+        display: none;
+        font-size: 1.8rem;
+        background: none;
+        border: none;
+        color: #b85c38;
+        cursor: pointer;
+      }
+      nav ul {
+        display: flex;
+        list-style: none;
+      }
+      nav ul li {
+        margin: 5px 10px;
+      }
+      nav ul li a {
+        font-weight: 500;
+        text-transform: uppercase;
+        font-size: 0.9rem;
+      }
+
+      /* Sections */
+      section {
+        padding: 80px 20px;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .intro p {
+        font-size: 1.1rem;
+      }
+      .shayari {
+        background: #fff0e6;
+        padding: 30px;
+        border-left: 5px solid #b85c38;
+        border-radius: 8px;
+        font-style: italic;
+      }
+      .video-container {
+        position: relative;
+        padding-bottom: 56.25%;
+        height: 0;
+        overflow: hidden;
+        max-width: 100%;
+        margin: 20px 0;
+      }
+      .video-container iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+      .wedding-details p,
+      .contact p {
+        font-weight: 500;
+      }
+
+      footer {
+        text-align: center;
+        padding: 40px 20px;
+        background: #fff5ee;
+        font-size: 0.9rem;
+        color: #666;
+      }
+
+      /* Responsive tweaks */
+      @media (max-width: 768px) {
+        h2 {
+          font-size: 1.5rem;
+        }
+        h3 {
+          font-size: 1.2rem;
+        }
+        nav ul li a {
+          font-size: 0.85rem;
+        }
+        section {
+          padding: 70px 15px;
+        }
+        .intro p {
+          font-size: 1rem;
+        }
+        .menu-toggle {
+          display: block;
+        }
+        nav ul {
+          position: absolute;
+          top: 60px;
+          right: 0;
+          background: #fff5ee;
+          flex-direction: column;
+          width: 100%;
+          max-height: 0;
+          overflow: hidden;
+          transition: max-height 0.3s ease-out;
+        }
+        nav ul.show {
+          max-height: 500px; /* big enough to show all links */
+        }
+        nav ul li {
+          text-align: center;
+          margin: 10px 0;
+        }
+      }
+
+      @media (max-width: 480px) {
+        section {
+          padding: 100px 10px 60px; /* top more, sides and bottom normal */
+        }
+        h2 {
+          font-size: 1.3rem;
+        }
+        h3 {
+          font-size: 1rem;
+        }
+        .shayari {
+          padding: 20px;
+          font-size: 0.95rem;
+        }
+        footer {
+          font-size: 0.8rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="nav-container">
+        <div class="nav-brand">A & S</div>
+        <button class="menu-toggle" aria-label="Menu">&#9776;</button>
+        <ul>
+          <li><a href="#intro">Intro</a></li>
+          <li><a href="#family">Our Families</a></li>
+          <li><a href="#shayari">Shayari</a></li>
+          <li><a href="#video">Pre-Wedding</a></li>
+          <li><a href="#wedding">Wedding Details</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Intro Section -->
+    <section id="intro" class="intro">
+      <h2>✨ About Us</h2>
+      <p>
+        <strong>Akshay</strong> – A Senior Product Manager, passionate about
+        building products and fascinated by technology, with a dream to change
+        the world with his ideas.
+      </p>
+      <p>
+        <strong>Saloni</strong> – A dedicated Doctor, driven by her love for
+        healing people and finding joy in their smiles.
+      </p>
+      <p>
+        Though our story began in a family setting, from the very first meeting
+        it felt like we had known each other for ages. That instant comfort,
+        connection, and understanding left no room for doubt — we were meant to
+        be together.
+      </p>
+    </section>
+
+    <!-- Families Section -->
+    <section id="family">
+      <h2>👨‍👩‍👧‍👦 Our Families</h2>
+      <p>
+        <strong>The Groom’s Family</strong> – Akshay is the proud son of
+        <strong>Pramod and Vanita Teli</strong>, who together run a pharmacy in
+        Bijapur, spreading care and wellness in the community. Their journey of
+        building a life rooted in hard work and compassion has always inspired
+        him. Akshay also shares a close bond with his elder sister,
+        <strong>Chaya</strong>, who has been both a guide and a friend.
+      </p>
+      <p>
+        <strong>The Bride’s Family</strong> – Saloni is the beloved daughter of
+        <strong>Ashok and Anita Tetwar</strong>, whose family is known for their
+        oil merchant business. Their honesty, resilience, and warmth have been
+        the foundation of her values. She is the cherished sister of
+        <strong>Shubham</strong> (elder) and <strong>Sanskar</strong> (younger),
+        who bring both strength and joy to her life.
+      </p>
+      <p>
+        Now, as these two families unite, it marks not just the beginning of
+        Akshay and Saloni’s forever but also the weaving together of two homes
+        filled with love, traditions, and endless celebrations ahead.
+      </p>
+    </section>
+
+    <!-- Shayari Section -->
+    <section id="shayari">
+      <h2>✍ Words from the Heart</h2>
+      <p>
+        When Akshay first met Saloni, words weren’t enough to capture what he
+        felt in that moment. So he
+        <strong>expressed his feelings in this shayari</strong> — a reflection
+        of that instant connection and admiration.
+      </p>
+      <div class="shayari">
+        <p>
+          Mulaqat choti thii, par asar gehra thaa,<br />
+          Uski ek muskaan mein saara jahan thehra thaa.
+        </p>
+        <p>
+          <strong>Naam hai Saloni</strong> — mehnat uski aadat hai, sapne uski
+          raaha,<br />
+          Azaadi uski soch hai, himmat uska gehna.<br />
+          Woh chahti hai jeena, har lamha apne andaaz se.
+        </p>
+        <p>
+          Safar ka shauk, baaton mein hai jadoo,<br />
+          Aur naach uska baarish jaisa —<br />
+          thoda madhosh, thoda beparwah.
+        </p>
+        <p>
+          Nazrein mili toh lamha thehar sa gaya,<br />
+          Kuch toh tha usme jo mera dil pe asar kar gaya.
+        </p>
+        <p>
+          Khoobsurti uski, jaise subah ki pehli kiran,<br />
+          Woh hai ek kahaani, ek khwab jaisi.
+        </p>
+        <p>
+          <strong
+            >Ab dua hai bas rab se ki,<br />
+            Phir se ho baat, aur dil kahe kuch khaas.</strong
+          >
+        </p>
+      </div>
+    </section>
+
+    <!-- Pre-Wedding Video Section -->
+    <section id="video">
+      <h2>🎬 Our Pre-Wedding Moments</h2>
+      <p>
+        Every love story deserves to be celebrated, and ours found its sparkle
+        in a retro theme. Here’s a glimpse of the laughter, fun, and timeless
+        memories we created before stepping into forever.
+      </p>
+      <div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+          frameborder="0"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- Wedding Details Section -->
+    <section id="wedding" class="wedding-details">
+      <h2>💒 Wedding Details</h2>
+      <p>
+        We're over the moon to begin our forever, and would love nothing more
+        than celebrating this special day with each one of you!
+      </p>
+      <p><strong>Date:</strong> 16 November 2025</p>
+      <p><strong>Time:</strong> 7:00 PM</p>
+      <p>
+        <strong>Venue:</strong> Ambassador Ajanta Hotel<br />
+        R-4, CIDCO, Jalna Road, Opposite High Court,<br />
+        Chhatrapati Sambhaji Nagar (Aurangabad), Maharashtra 431003
+      </p>
+      <p>
+        <a
+          href="https://www.google.com/maps/place/Ambassador+Ajanta+Hotel"
+          target="_blank"
+          >View on Google Maps</a
+        >
+      </p>
+      <p>
+        Your presence, blessings, and love are the most cherished gifts we could
+        ask for.
+      </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <h2>📞 Contact & Assistance</h2>
+      <p>
+        For any queries, directions, or assistance on our wedding day, feel free
+        to reach out to:
+      </p>
+      <p>
+        <strong>Shubham Tetwar (Bride’s Elder Brother):</strong> [Insert number]
+      </p>
+      <p><strong>Ashok Tetwar (Bride’s Father):</strong> [Insert number]</p>
+      <p><strong>Pramod Teli (Groom’s Father):</strong> [Insert number]</p>
+      <p><strong>Akshay Teli (Groom):</strong> [Insert your number]</p>
+      <p>
+        We are happy to help you with any information or guidance you may need
+        to make your experience seamless and joyful!
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>❤ Designed with love by Akshay for Saloni</footer>
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector("nav ul");
+      const navItems = document.querySelectorAll("nav ul li a");
+
+      menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+      });
+
+      // Close the menu after clicking any nav link (only for small screens)
+      navItems.forEach((link) => {
+        link.addEventListener("click", () => {
+          if (window.innerWidth <= 768) {
+            // only on small screens
+            navLinks.classList.remove("show");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
